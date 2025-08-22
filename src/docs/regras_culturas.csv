@@ -1,0 +1,6 @@
+cultura,temperatura_min,temperatura_max,umidade_min,umidade_max,solo
+Milho,20,30,60,80,argiloso;arenoso
+Soja,20,30,50,70,argiloso
+Café,18,24,70,80,latossolo
+Arroz,24,30,70,90,hidromórfico
+Trigo,10,20,40,60,argiloso;siltoso
